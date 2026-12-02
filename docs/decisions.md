@@ -28,8 +28,9 @@ Newest first. One entry per decision: what, why, and where it is described.
   and whole-run fit, plus next-range prediction.** Why: equal intervals,
   and no method is scored on data it used.
   → [ekf-results.md](knowledge/ekf-results.md#how-it-is-scored)
-- **Results in `results/` (not `report/`) for now.** Why: the report is
-  written later (user, 2026-12-02).
+- ~~**Results in `results/` (not `report/`) for now.**~~ Superseded on
+  2026-12-02: results are generated into `report/results/` (as in lab 3) and
+  the duplicate `results/` was removed, so the repo holds one copy.
 
 ## 2026-12-02 — Scope
 

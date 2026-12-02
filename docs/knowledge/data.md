@@ -77,6 +77,19 @@ and the UWB positions change.
   `loc_square_left`). Cause not known. Per-anchor table:
   [prep §7](../../prep/README.md#7-covariance-matrices-q-and-r).
 
+## Uncertainty fields in the messages (checked 2026-12-02)
+
+No sensor reports a usable covariance. All EKF covariances are our own
+estimates ([ekf-implementation.md](ekf-implementation.md#parameters-configpy-chosen-2026-12-02)).
+
+- `/odom`: `pose.covariance` and `twist.covariance` are all zeros in every
+  message of all three bags. In ROS, all zeros means "unknown".
+- `/joint_states`: the message type has no uncertainty field.
+- `tag_status`: `qf` and `distance_qf` are always 1.0.
+- `tag_pose.quality`: 0.0–1.0 (mean 0.70–0.82). It is 0.0 in 17–29 % of
+  messages, even when the position looks good. It is not a covariance, and
+  its meaning is unknown (Q6).
+
 ## Timing of `joint_states.velocity` (2026-12-02)
 
 - The encoder distance between messages k−1 and k matches

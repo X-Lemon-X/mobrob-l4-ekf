@@ -21,7 +21,7 @@ Python 3.12 with numpy, scipy and matplotlib.
 ```bash
 export PYTHONPATH=beacon_localization:ekf_localization
 python3 -m ekf_localization.analyze ../data/loc_5m_ret ../data/loc_square_left \
-    ../data/loc_square_right --out ../results
+    ../data/loc_square_right --out ../report/results
 # options: --range-sigma 0.15 --position-sigma 0.15 --wheel-noise 0.02 --tag-height 0.3
 ```
 
@@ -31,7 +31,7 @@ This writes `results.md` and three figures per bag: `<bag>_xy.png`,
 Noise sweep (both variants, 16 parameter pairs each, about 30 s):
 
 ```bash
-python3 -m ekf_localization.sweep ../data/loc_* --out ../results/sweep.md
+python3 -m ekf_localization.sweep ../data/loc_* --out ../report/results/sweep.md
 ```
 
 ## 2. Tests

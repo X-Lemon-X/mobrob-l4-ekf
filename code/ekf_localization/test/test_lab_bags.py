@@ -78,3 +78,21 @@ def test_modes_cover_both_variants():
         ObservationMode.RANGES,
         ObservationMode.TAG_POSE,
     ]
+
+
+def test_every_markdown_table_row_has_the_header_column_count(compared):
+    from ekf_localization.report import full_report
+
+    report = full_report(list(compared.values()), "settings")
+    table_lines = [line for line in report.splitlines() if line.startswith("|")]
+    blocks, current = [], []
+    for line in report.splitlines():
+        if line.startswith("|"):
+            current.append(line)
+        elif current:
+            blocks.append(current)
+            current = []
+    assert table_lines
+    for block in blocks + ([current] if current else []):
+        widths = {line.count("|") for line in block}
+        assert len(widths) == 1, block[0]

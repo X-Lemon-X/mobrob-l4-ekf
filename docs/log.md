@@ -6,6 +6,27 @@ linked pages; this file is the short version.
 
 ---
 
+## 2026-12-02 — Report written
+
+**Done**
+- `report/report.md`: data, EKF formulas, covariances and how they were
+  chosen, implementation, evaluation method, results (T2), simple vs
+  baseline (T3), conclusions. Figures generated into `report/results/`;
+  live view screenshot in `report/figures/`.
+- Removed the duplicate `results/`; `code/results/` is git-ignored.
+- Fixed a broken table header (`|r|` split the columns), plus a test that
+  checks the column count of every table.
+
+**Found**
+- No sensor publishes a covariance (`/odom` covariances are all zero) →
+  [data.md](knowledge/data.md#uncertainty-fields-in-the-messages-checked-2026-12-02)
+- `data/README.md` holds a copy of the lab 3 code README, not a data
+  description (it was like that in the first commit).
+
+**Next**
+- Confirm the authors (Q7: copied from lab 3).
+- Merge `lab4-ekf` into `main`; export the archive (`git archive`) for eportal.
+
 ## 2026-12-02 — EKF implemented, tested and compared
 
 **Done**
@@ -15,7 +36,7 @@ linked pages; this file is the short version.
   a ground-truth simulation, and lab 3 numbers reproduced. The node was
   tested with `ros2 bag play` on Jazzy.
 - Results for all methods on all bags → [ekf-results.md](knowledge/ekf-results.md),
-  [`results/results.md`](../results/results.md)
+  [`report/results/results.md`](../report/results/results.md)
 
 **Decisions** → [decisions.md](decisions.md#2026-12-02--implementation):
 lab 3 code copied, zero-order hold on wheel speeds, rigid-fit initialization,
@@ -35,8 +56,8 @@ noise values from the NIS sweep, fair scoring rules.
   odometry); `results/` regenerated.
 
 **Next**
-- Write the report (formulas from `prep/`, numbers from `results/`).
-- Decide whether `results/` figures are committed (repo-cleanliness rule).
+- ~~Write the report (formulas from `prep/`, numbers from `results/`).~~ Done, see the entry above.
+- ~~Decide whether `results/` figures are committed (repo-cleanliness rule).~~ Done, see the entry above.
 - If a robot session happens: measure tag height and offset (Q1, Q3),
   record with `/cmd_vel` (Q13).
 

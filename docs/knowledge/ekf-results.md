@@ -1,9 +1,9 @@
-# EKF results on the lab bags (`results/`)
+# EKF results on the lab bags (`report/results/`)
 
 Measured 2026-12-02 with the default parameters
 ([ekf-implementation.md](ekf-implementation.md#parameters-configpy-chosen-2026-12-02)).
-Full tables and figures: [`results/results.md`](../../results/results.md).
-Sweep: [`results/sweep.md`](../../results/sweep.md).
+Full tables and figures: [`report/results/results.md`](../../report/results/results.md).
+Sweep: [`report/results/sweep.md`](../../report/results/sweep.md).
 Reproduce: `python3 -m ekf_localization.analyze ...` (see [code/README.md](../../code/README.md)).
 
 ## How it is scored
@@ -83,7 +83,7 @@ model. Not verified.
 ## Noise sweep
 
 16 pairs per variant, averaged over the three bags
-([`results/sweep.md`](../../results/sweep.md)).
+([`report/results/sweep.md`](../../report/results/sweep.md)).
 
 - **Baseline:**
   - σ_r = 0.10 → NIS/dim 1.3–1.4, 13–17 % of ranges rejected.

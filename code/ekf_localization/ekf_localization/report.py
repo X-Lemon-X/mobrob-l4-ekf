@@ -92,7 +92,7 @@ def bag_section(bag: ComparedBag) -> str:
             "### Prediction of the next range set [m]",
             "Residual r_i - |p - a_i| with p = the method's last position before the range set "
             "arrived, so no method has used the ranges it is scored on.",
-            table(_range_rows(bag), ["method", "ranges", "RMSE", "median |r|", "p95 |r|"]),
+            table(_range_rows(bag), ["method", "ranges", "RMSE", "median abs(r)", "p95 abs(r)"]),
             "### Filter consistency",
             table(
                 _consistency_rows(bag),

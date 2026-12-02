@@ -89,7 +89,7 @@ Rigid-aligned to each method; lag > 0 means the method is behind the odometry. T
 
 Residual r_i - |p - a_i| with p = the method's last position before the range set arrived, so no method has used the ranges it is scored on.
 
-| method | ranges | RMSE | median |r| | p95 |r| |
+| method | ranges | RMSE | median abs(r) | p95 abs(r) |
 |---|---|---|---|---|
 | tag_pose (built-in) | 783 | 0.235 | 0.162 | 0.453 |
 | beacon LS (2d) | 783 | 0.182 | 0.128 | 0.302 |
@@ -174,7 +174,7 @@ Rigid-aligned to each method; lag > 0 means the method is behind the odometry. T
 
 Residual r_i - |p - a_i| with p = the method's last position before the range set arrived, so no method has used the ranges it is scored on.
 
-| method | ranges | RMSE | median |r| | p95 |r| |
+| method | ranges | RMSE | median abs(r) | p95 abs(r) |
 |---|---|---|---|---|
 | tag_pose (built-in) | 92 | 0.238 | 0.059 | 0.479 |
 | beacon LS (2d) | 92 | 0.305 | 0.083 | 0.664 |
@@ -258,7 +258,7 @@ Rigid-aligned to each method; lag > 0 means the method is behind the odometry. T
 
 Residual r_i - |p - a_i| with p = the method's last position before the range set arrived, so no method has used the ranges it is scored on.
 
-| method | ranges | RMSE | median |r| | p95 |r| |
+| method | ranges | RMSE | median abs(r) | p95 abs(r) |
 |---|---|---|---|---|
 | tag_pose (built-in) | 558 | 0.195 | 0.113 | 0.401 |
 | beacon LS (2d) | 558 | 0.177 | 0.120 | 0.332 |

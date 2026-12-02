@@ -297,3 +297,7 @@ tags
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/python,emacs,ros2,visualstudiocode,vim
+
+# outputs of the analysis tools when run from code/ without --out
+code/results/
+code/results_live/

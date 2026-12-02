@@ -4,7 +4,7 @@ Everything we know and decide about lab 4 (EKF localization: fusing wheel odomet
 with Decawave UWB ranging), in plain Markdown.
 Code lives in [`code/`](../code/), the report in [`report/`](../report/report.md),
 lab preparation notes (EKF equations) in [`prep/`](../prep/README.md),
-generated results in [`results/`](../results/results.md); this folder holds explanations, plans and decisions.
+the report and its generated results in [`report/`](../report/report.md); this folder holds explanations, plans and decisions.
 
 ## Layout
 
