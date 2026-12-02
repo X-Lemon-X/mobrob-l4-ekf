@@ -1,0 +1,26 @@
+# Tooling for the lab 4 code. ROS 2 packages are built with colcon from code/;
+# this file only configures the formatter, linter and tests.
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Copied unchanged from lab 3 (mobrob-l3-decawave); linted there, not re-formatted here.
+extend-exclude = ["code/beacon_localization", "code/decawave_msgs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C90", "PLR"]
+ignore = ["PLR2004"]  # numeric literals in tests are the expected values
+
+[tool.ruff.lint.isort]
+known-first-party = ["beacon_localization", "ekf_localization"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.pylint]
+max-args = 5
+max-statements = 50
+
+[tool.pytest.ini_options]
+pythonpath = ["code/beacon_localization", "code/ekf_localization"]
+testpaths = ["code/ekf_localization/test"]
